@@ -1,0 +1,35 @@
+body{
+    background-image: url("./media/yellow-stripes.png");
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    letter-spacing: 0.1em;
+    text-align: center;
+    font-style: italic;
+    color: #8d7949;
+}
+
+p{
+
+    margin-top: 0;
+    margin-bottom: 5p;
+}
+
+h1{
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.play-btn, .play-btn2{
+    background-color: #ffffff;
+    color: #8d7949;
+    border: solid 7px #ffee8b;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: bold;
+}
